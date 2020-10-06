@@ -6,7 +6,7 @@
 | :---------------- | :-------: | :------------------------ |
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
-| `full_name`       | string    | not null, indexed         |
+| `fullname`        | string    | not null, indexed         |
 | `pronouns`        | string    |                           |
 | `role`            | string    |                           |
 | `team`            | string    |                           |
@@ -15,7 +15,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-- index on `full_name`
+- index on `fullname`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 
