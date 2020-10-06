@@ -69,11 +69,10 @@
 | `end_date`      | datetime    |                                |
 | `due_date`      | datetime    |                                |
 | `assignee_id`   | references  | not null, indexed, foreign key |
-| `owner_id`      | references  | not null, indexed, foreign key |
+| `creator_id`    | references  | not null, indexed, foreign key |
 | `project_id`    | references  | not null, indexed, foreign key |
 | `created_at`    | datetime    | not null                       |
 | `updated_at`    | datetime    | not null                       |
 
-- `owner_id` references `users` table, `foreign_key: { to_table: :users }`
+- `creator_id` references `users` table, `foreign_key: { to_table: :users }`
 - `assignee_id` references `users` table, `foreign_key: { to_table: :users }`
-
