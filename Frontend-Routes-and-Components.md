@@ -1,4 +1,4 @@
-# Frontend Routes
+# Frontend Routes and Components
 The following routes, defined in `App`, will render components between `SideBar` and `Footer`.
 
 ## Splash
