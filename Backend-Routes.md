@@ -33,7 +33,6 @@
 
 ### `tasks`
 + `GET /api/workspaces/:workspace_id/tasks` - returns all tasks that belong to `:workspace_id`
-
 + `POST /api/workspaces/:workspace_id/tasks` - create a task that belong to `:workspace_id`
 + `GET /api/workspaces/:workspace_id/tasks/:id` - returns task
 + `PATCH /api/workspaces/:workspace_id/tasks/:id` - edit a task
