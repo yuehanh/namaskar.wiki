@@ -15,6 +15,7 @@
         user_ids: [25]
       },
     },
+
     users: {
       11: {
         id: 11,
@@ -44,7 +45,6 @@
         workspace_ids: [2]
       }
     },
-
     
     projects: {
       1: {
@@ -70,6 +70,7 @@
         creator_id: 11,
       }
     },
+
     tasks: {
       1: {
         id: 11,
@@ -108,15 +109,17 @@
         assignee_id: 11,
       }
     }
-
   },
+
   ui: {
     loading: true/false
   },
+
   errors: {
     login: ["Incorrect username/password combination"],
     tasks: ["Task name cannot be blank"],
   },
+
   session: { currentUserId: 25 }
 }
 ```
