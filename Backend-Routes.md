@@ -7,8 +7,8 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/:id` - returns the user information
-+ `EDIT /api/users/:id` - edit the user information
++ `GET /api/users/:id` - returns a user
++ `EDIT /api/users/:id` - edit a user
 + `POST /api/users` - sign up
 + `GET /api/workspaces/:workspace_id/users` - returns all user that belongs to `:workspace_id`
 
