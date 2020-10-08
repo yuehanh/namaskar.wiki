@@ -7,5 +7,5 @@ Welcome to the namaskar wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
++ [Frontend routes and components](Frontend-Routes-and-Components)
 + [Backend routes](backend-routes)
