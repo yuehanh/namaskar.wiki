@@ -55,7 +55,6 @@
         workspace_id: 2,
         user_id: 25,
       }
-
     }
     projects: {
       1: {
@@ -119,7 +118,6 @@
         assignee_id: 11,
       }
     }
-
   },
   ui: {
     loading: true/false
