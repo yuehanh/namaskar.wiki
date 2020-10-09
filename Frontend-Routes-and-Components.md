@@ -1,4 +1,4 @@
-# Frontend Routes and Components
+# Frontend Routes
 The following routes, defined in `App`, will render components between `SideBar` and `Footer`.
 
 ## Splash
@@ -23,19 +23,19 @@ The following routes, defined in `App`, will render components between `SideBar`
 ## Project
 + `/:workspaceId/projects/new`
   + `ProjectForm`
-+ `/:workspaceId/projects/edit`
++ `/:workspaceId/:projectId/edit`
   + `ProjectForm`
-+ `/:workspaceId/:projectId/`
++ `/:workspaceId/:projectId`
   + `ProjectShow`
     + `TaskIndex`
       + `TaskIndexItem`
 
 ## User
-+ `/:workspaceId/:userId`
++ `/:userId`
   + `UserShow`
     + `TaskIndex`
       + `TaskIndexItem`
-+ `/:workspaceId/:userId/edit`
++ `/:userId/edit`
   + `UserForm`
 
 
@@ -45,5 +45,5 @@ The following routes, defined in `TaskIndex`, will render components between `Si
 
 + `/:workspaceId/:userId/:taskId`
   + `TaskShow`
-+ `/:workspaceId/:userId/:taskId/edit`
++ `/:workspaceId/:projectId/:taskId/edit`
   + `TaskForm`
