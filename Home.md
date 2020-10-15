@@ -2,7 +2,7 @@ Welcome to the namaskar wiki!
 
 # Namaskar Design Documents
 
-[Namaskar Live](https://namaskar-team.herokuapp.com/#/)
+[Namaskar Live](https://namaskar-team.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
