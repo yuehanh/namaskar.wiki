@@ -11,7 +11,7 @@ Namaskar, an Asana clone, is a team/project management webapp that facilitates c
 
 ### 3. Workspaces (10/16/2020, 1 days)
   + Logged in users can create workspaces
-  + Can switch between team pages
+  + Can switch between workspace pages
   + Logged in users can edit existing workspaces
 
 ### 4. Projects (10/19/2020, 1 days)
